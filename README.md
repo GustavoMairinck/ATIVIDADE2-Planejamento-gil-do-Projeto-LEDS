@@ -38,5 +38,13 @@ Responsável por acompanhar o andamento da sprint, organizar o fluxo de trabalho
 
 Responsável por implementar as funcionalidades, organizar o código, testar o sistema e realizar os ajustes necessários.
 
+##Os principais riscos ou gargalos previstos para o projeto são:
+
+- Dificuldade em definir quais informações devem ser obrigatórias no cadastro das atividades;
+- Falta de padronização no preenchimento das atividades pelos usuários;
+- Possíveis conflitos de horário entre atividades cadastradas;
+
+
+
 ---
 
