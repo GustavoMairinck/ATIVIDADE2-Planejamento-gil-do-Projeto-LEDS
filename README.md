@@ -1,4 +1,4 @@
-# ATIVIDADE2-Planejamento-gil-do-Projeto-LEDS
+# ATIVIDADE 2  Planejamento agil do Projeto LEDS
 planejamento ágil inicial para um projeto do LEDS, aplicando conceitos de organização de equipes, fluxo de trabalho e entrega de software.
 
 
@@ -46,7 +46,7 @@ Responsável por implementar as funcionalidades, organizar o código, testar o s
 
 ---
 
-# [ATIVIDADE] Pull Request documentado no Projeto LEDS
+# ATIVIDADE 3 - Pull Request documentado no Projeto LEDS
 
 ## Branch criada
 
@@ -57,9 +57,13 @@ feature/documentacao-fluxo-git
 - docs: adiciona descrição do fluxo de versionamento
 - docs: adiciona checklist de revisão e validação
 
+## Link do Repositório
+
+https://github.com/GustavoMairinck/ATIVIDADE2-Planejamento-gil-do-Projeto-LEDS
+
 ## Pull Request
 
-xxxxxx
+https://github.com/GustavoMairinck/ATIVIDADE2-Planejamento-gil-do-Projeto-LEDS/pull/6
 
 ## Descrição das alterações feitas
 
@@ -80,6 +84,3 @@ Foi adicionada documentação ao README.md descrevendo o fluxo de versionamento 
 - [x] O Pull Request possui descrição clara.
 - [x] As evidências de validação foram registradas.
 
-## Reflexão técnica final
-
-O uso de branches permite organizar alterações sem modificar diretamente a branch principal. Os commits semânticos facilitam o entendimento do histórico do projeto, enquanto o Pull Request simula uma etapa de revisão antes da integração das mudanças.
